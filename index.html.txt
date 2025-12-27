@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraktionsverwaltung Bewerbung</title>
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            font-family: Arial;
+        }
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            border: 1px solid #444;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            background: #222;
+            color: white;
+            border: 1px solid #555;
+        }
+        button {
+            padding: 12px 20px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Fraktionsverwaltung Bewerbung</h1>
+
+<form action="mailto:tt5479009@gmail.com" method="post" enctype="text/plain">
+<table>
+    <tr>
+        <td>Name</td>
+        <td><input type="text" name="Name" required></td>
+    </tr>
+    <tr>
+        <td>Alter</td>
+        <td><input type="number" name="Alter" required></td>
+    </tr>
+    <tr>
+        <td>Erfahrung / Fähigkeiten</td>
+        <td><textarea name="Erfahrung" rows="4"></textarea></td>
+    </tr>
+    <tr>
+        <td>Warum Fraktionsverwaltung?</td>
+        <td><textarea name="Warum" rows="4"></textarea></td>
+    </tr>
+    <tr>
+        <td>Onlinezeiten</td>
+        <td><input type="text" name="Onlinezeiten"></td>
+    </tr>
+    <tr>
+        <td>Discord Name + ID</td>
+        <td><input type="text" name="Discord"></td>
+    </tr>
+    <tr>
+        <td colspan="2" style="text-align:center;">
+            <button type="submit">Bewerbung absenden</button>
+        </td>
+    </tr>
+</table>
+</form>
+
+</body>
+</html>
